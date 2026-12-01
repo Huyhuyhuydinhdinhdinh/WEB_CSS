@@ -1,0 +1,9 @@
+.navbar-brand:hover {
+    color: #fff;
+}
+
+@media (max-width: 576px) {
+    .nav {
+        gap: 0.5rem;
+    }
+}
